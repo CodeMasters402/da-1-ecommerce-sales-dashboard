@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Data — never commit raw data (download with src/download_data.py)
+data/
+*.csv
+*.zip
+
+# Environment / secrets
+.env
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
