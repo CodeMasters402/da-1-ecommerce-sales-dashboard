@@ -1,0 +1,5 @@
+# Dev-only dependencies: tests + dashboard screenshots. Not needed to run the app.
+# Install: pip install -r requirements-dev.txt
+# Screenshots also need a Chromium binary: playwright install chromium
+pytest==9.2.0
+playwright==1.65.3
